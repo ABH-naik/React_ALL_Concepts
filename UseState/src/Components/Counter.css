@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh; /* ensure body covers full height */
+}
+
+.center-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.center-box {
+  width: 200px;
+  height: 100px;
+  background: azure;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;          /* stack children vertically */
+  justify-content: space-between;  /* push content to top and bottom */
+  align-items: center;             /* center items horizontally */
+  padding: 20px 0;                 /* space for content */
+}
+
